@@ -8,8 +8,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=58A6FF" alt="Go" />
+  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=58A6FF" alt="Java" />
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
   <img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=58A6FF" alt="C" />
+  <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=58A6FF" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=58A6FF" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/AI%20%26%20ML-161b22?style=flat-square&logo=pytorch&logoColor=58A6FF" alt="AI & ML" />
   <img src="https://img.shields.io/badge/Open%20Source-161b22?style=flat-square&logo=github&logoColor=58A6FF" alt="Open Source" />
   <img src="https://komarev.com/ghpvc/?username=sampadpanigrahy&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views" />
@@ -27,6 +31,8 @@ class SampadSekharPanigrahy:
     currently   = "Building my first projects and starting with open source"
     learning    = ["Python", "Machine Learning", "Git & GitHub", "DSA"]
     collab_on   = ["Beginner-friendly open-source projects", "AI/ML mini projects"]
+    languages   = ["Go", "Java", "Python", "SQL", "C"]
+    cloud_ops   = ["AWS", "GCP", "Kubernetes", "Docker", "Terraform", "ArgoCD", "Datadog"]
     ask_me      = ["C", "Python"]
     fun_fact    = "Every big project starts with a small commit ⚡"
 ```
@@ -79,7 +85,28 @@ A Python project.
 **Programming Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python&theme=dark" alt="C, Python" />
+  <img src="https://skillicons.dev/icons?i=go,java,python,c&theme=dark" alt="Go, Java, Python, C" />
+</p>
+
+**Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="SQL: MySQL, PostgreSQL" />
+</p>
+
+**Cloud & DevOps**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,terraform&theme=dark" alt="AWS, GCP, Kubernetes, Docker, Terraform" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS%20EKS-161b22?style=for-the-badge&logo=amazoneks&logoColor=58A6FF" alt="AWS EKS" />
+  <img src="https://img.shields.io/badge/AWS%20RDS-161b22?style=for-the-badge&logo=amazonrds&logoColor=58A6FF" alt="AWS RDS" />
+  <img src="https://img.shields.io/badge/AWS%20S3-161b22?style=for-the-badge&logo=amazons3&logoColor=58A6FF" alt="AWS S3" />
+  <img src="https://img.shields.io/badge/AWS%20Lambda-161b22?style=for-the-badge&logo=awslambda&logoColor=58A6FF" alt="AWS Lambda" />
+  <img src="https://img.shields.io/badge/ArgoCD-161b22?style=for-the-badge&logo=argo&logoColor=58A6FF" alt="ArgoCD" />
+  <img src="https://img.shields.io/badge/Datadog-161b22?style=for-the-badge&logo=datadog&logoColor=58A6FF" alt="Datadog" />
 </p>
 
 **Tools**
