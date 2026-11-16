@@ -47,38 +47,6 @@ class SampadSekharPanigrahy:
   <!-- GMAIL: <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Gmail-161b22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" /></a> -->
 </p>
 
-<!-- ===================== PROJECTS ===================== -->
-## 🚀 Projects
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 💻 C Projects
-
-My first programs in C, written while learning the basics.
-
-<img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=58A6FF" alt="C" />
-
-<a href="https://github.com/sampadpanigrahy/C-PROJECTS"><img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=0d1117" alt="View repository" /></a>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 👁️ Eye Blinker
-
-A Python project.
-
-<img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
-
-<a href="https://github.com/sampadpanigrahy/eye-blinker"><img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=0d1117" alt="View repository" /></a>
-
-</td>
-</tr>
-</table>
-
-<p align="center"><i>More projects coming soon 🚧</i></p>
-
 <!-- ===================== STACK & STATS ===================== -->
 ## 🛠️ Tech Stack
 
